@@ -13,11 +13,12 @@
 // https://on.cypress.io/configuration
 // ***********************************************************
 
-// Import commands.js using ES2015 syntax:
-import './commands'
 
 const { addClerkCommands } = require('@clerk/testing/cypress')
 
 addClerkCommands({ Cypress, cy })
 
-require('./commands')
+// Comandos do projeto: os comuns primeiro, depois um arquivo por assunto
+require('./commands.js')
+require('./commands/login')
+require('./commands/lancamentos')
